@@ -1,5 +1,5 @@
 ## Trigger Deploy
-* URL    : `<url_for_orchestrator>/api/v1/trigger-deploy`
+* URL    : `<url_for_deployer>/api/v1/trigger-deploy`
 * METHOD : `POST`
 * REQUEST PARAMETERS :
 
