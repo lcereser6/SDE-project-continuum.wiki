@@ -61,3 +61,20 @@ scanner_eta| string | Estimated time of arrival for the scanner |
 
 * RETURNS : 
 Status code (e.g. 200)
+
+#### Update action
+
+* URL : `<url_for_db_proxy>/api/v1/update-action`
+* METHOD : `POST`
+* PARAMETERS : 
+
+| Parameter |Type| Description | 
+| ----------- | ----------- | ----------- | 
+| status_name | String |name of the status field of the service to update|
+| eta_name | String |name of the eta field of the service to update |
+| status | String | status value |
+| eta | String | eta value|
+| action_uid| String | Action to update
+
+* RETURNS : 
+Status code (e.g. 200)
