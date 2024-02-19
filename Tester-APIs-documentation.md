@@ -1,5 +1,5 @@
 ## Trigger test
-* URL    : `<url_for_orchestrator>/api/v1/trigger-test`
+* URL    : `<url_for_tester>/api/v1/trigger-test`
 * METHOD : `POST`
 * REQUEST PARAMETERS :
 
